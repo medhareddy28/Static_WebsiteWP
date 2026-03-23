@@ -1,0 +1,412 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+body {
+    background: linear-gradient(to top,rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url("A1.jpeg");
+    background-size: cover;
+    background-position: center;
+    font-family: Arial;
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    padding: 15px 50px;
+}
+
+.icon {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 30px;
+    color: orangered;
+    font-weight: bold;
+}
+
+.rem {
+    display: flex;
+    gap: 40px;
+}
+
+.rem a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.rem a:hover {
+    color: orangered;
+}
+
+/* Search */
+.sear {
+    display: flex;
+    gap: 10px;
+}
+
+.search-box {
+    padding: 8px;
+    border: 1px solid orangered;
+    background: transparent;
+    color: white;
+    border-radius: 5px;
+}
+
+#srch {
+    background: orangered;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#srch:hover {
+    background: white;
+    color: orangered;
+}
+
+/* Hero */
+/* HERO SECTION */
+.main {
+    padding: 120px 80px;
+    max-width: 1000px;
+}
+
+/* Big Heading */
+.content h1 {
+    font-size: 60px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+/* Orange highlight word */
+.content h1 span {
+    color: orangered;
+}
+
+/* Paragraph */
+.content p {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #ddd;
+    line-height: 1.6;
+    max-width: 600px;
+}
+
+/* Sub heading */
+.content h2 {
+    margin-top: 30px;
+    color: orangered;
+    font-size: 28px;
+}
+
+/* Button */
+.content button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    font-size: 16px;
+    background: orangered;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.content button:hover {
+    background: white;
+    color: orangered;
+}
+
+
+/* Sections */
+.sec {
+    margin: 40px auto;
+    width: 90%;
+    padding: 40px;
+    border-radius: 15px;
+    background: rgba(0,0,0,0.5);
+    border: 1px solid orangered;
+    backdrop-filter: blur(10px);
+}
+
+
+/* Courses */
+.course-cont {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.course-card {
+    width: 250px;
+    padding: 15px;
+    border-radius: 12px;
+    background: rgba(0,0,0,0.6);
+    border: 1px solid orangered;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.course-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.course-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255,115,0,0.5);
+}
+
+.course-card h3 {
+    color: orangered;
+    margin: 10px 0;
+}
+
+/* Price */
+.price {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.discount {
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.original {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Forms */
+input, textarea {
+    margin: 10px 0;
+    padding: 10px;
+    width: 100%;
+    background: white;
+    color:black;
+    border: 1px solid orangered;
+    border-radius: 5px;
+    color: white;
+}
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+
+    background: white;
+    color: black; 
+
+    border: 2px solid orangered;
+    border-radius: 8px;
+}
+textarea {
+    height: 80px;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color:gray;
+}
+
+/* Buttons */
+button {
+    padding: 10px;
+    background: orangered;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+    color: orangered;
+}
+
+/* Contact Layout */
+.contact-container {
+    width: 80%;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 15px;
+    border: 2px solid orangered;
+
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+}
+/* Contact Box SAME as Register */
+.contact-box {
+    width: 60%;
+    margin: 80px auto;
+    padding: 40px;
+
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(10px);
+
+    border: 2px solid orangered;
+    border-radius: 15px;
+
+    box-shadow: 0 0 20px rgba(255, 115, 0, 0.2);
+}
+.contact-info {
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.contact-info p {
+    font-size: 18px;
+}
+
+.contact-info span {
+    font-weight: bold;
+    color: white;
+}
+
+.contact-box {
+    width: 350px;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid orangered;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(10px);
+}
+.contact-box button {
+    background: orangered;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.contact-box button:hover {
+    background: white;
+    color: orangered;
+}
+/* Container */
+.course-card {
+    width: 85%;
+    margin: 30px auto;
+    padding: 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(10px);
+
+    border: 2px solid orangered;
+    border-radius: 15px;
+
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.course-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 20px rgba(255, 115, 0, 0.3);
+}
+
+/* Image */
+.course-img img {
+    width: 200px;
+    border-radius: 10px;
+}
+
+/* Content */
+.course-content {
+    flex: 1;
+}
+
+.course-content h2 {
+    color: orangered;
+    margin-bottom: 10px;
+}
+
+.course-content p {
+    margin: 5px 0;
+}
+
+.course-content span {
+    color: orangered;
+    font-weight: bold;
+}
+
+/* Curriculum */
+.curriculum {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.course-content ul {
+    margin-left: 20px;
+}
+
+/* Info Row */
+.course-info {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Old price */
+.old {
+    text-decoration: line-through;
+    color: gray;
+    margin-left: 8px;
+}
+
+/* Button */
+.course-btn button {
+    background: orangered;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.course-btn button:hover {
+    background: white;
+    color: orangered;
+}
+/* Certification Cards */
+.cert-card {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid orangered;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(10px);
+    margin-bottom: 20px;
+}
+
+.cert-card img {
+    width: 200px;
+    border-radius: 10px;
+}
+
+.cert-card h2 {
+    color: orangered;
+}

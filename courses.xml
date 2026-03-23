@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<courses>
+
+    <course>
+        <title>Machine Learning</title>
+        <instructor>Dr. Rita</instructor>
+        <price>479</price>
+        <duration>3 months</duration>
+        <rating>4.6</rating>
+    </course>
+
+    <course>
+        <title>Deep Learning</title>
+        <instructor>Dr. Reddy</instructor>
+        <price>499</price>
+        <duration>4 months</duration>
+        <rating>4.7</rating>
+    </course>
+
+    <course>
+        <title>Data Science</title>
+        <instructor>Dr. Geeta</instructor>
+        <price>479</price>
+        <duration>3 months</duration>
+        <rating>4.5</rating>
+    </course>
+
+    <course>
+        <title>AI Basics</title>
+        <instructor>Mr. Rao</instructor>
+        <price>399</price>
+        <duration>2 months</duration>
+        <rating>4.4</rating>
+    </course>
+
+</courses>
